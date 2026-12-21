@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helldivers Hotfixer Modpack — Choose your experience</title>
+<meta name="description" content="Helldivers Hotfixer Modpack: HellForge mods for Helldivers 2. Choose Vanilla+ (better handling, more attachments, quality of life) or the Complete Experience (the full pack with balance changes).">
+<style>
+:root{--bg:#fff;--fg:#1c2128;--mut:#59636e;--line:#d1d9e0;--card:#f6f8fa;--acc:#0b5cad;--g:#1a7f37;--r:#c62828;--y:#8a6100}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1117;--fg:#e6edf3;--mut:#9198a1;--line:#30363d;--card:#161b22;--acc:#58a6ff;--g:#3fb950;--r:#ff7b72;--y:#e3b341}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--acc)}
+.layout{display:flex;max-width:1200px;margin:0 auto;gap:2rem;padding:0 1rem}
+nav#toc{position:sticky;top:0;align-self:flex-start;width:250px;flex:none;max-height:100vh;overflow:auto;padding:1rem 0;font-size:.85rem}
+nav#toc a{display:block;padding:.15rem .5rem;color:var(--mut);text-decoration:none;border-left:2px solid transparent}
+nav#toc a:hover{color:var(--fg);border-left-color:var(--acc)}
+nav#toc a.t2{font-weight:600;color:var(--fg);margin-top:.6rem}
+nav#toc a.t3{padding-left:1.1rem}
+main{min-width:0;flex:1;padding-bottom:4rem}
+h1{font-size:1.9rem;margin:1.5rem 0 .3rem}
+h2{font-size:1.5rem;margin:2.2rem 0 .6rem;padding-bottom:.3rem;border-bottom:1px solid var(--line)}
+h3{font-size:1.2rem;margin:1.6rem 0 .5rem}
+h4{font-size:1.05rem;margin:1.2rem 0 .4rem}h5{font-size:1rem;margin:1rem 0 .3rem}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:.6rem 0;display:flex;gap:.5rem;flex-wrap:wrap;border-bottom:1px solid var(--line)}
+.bar input{flex:1;min-width:180px;padding:.45rem .7rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit}
+.bar button{padding:.45rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);font:inherit;cursor:pointer}
+.bar button:hover{border-color:var(--acc)}
+.key{color:var(--mut)}
+.c-green{color:var(--g)}.c-red{color:var(--r)}.c-yellow{color:var(--y)}
+details.w{border:1px solid var(--line);border-radius:8px;margin:.5rem 0;background:var(--card)}
+details.w>summary{cursor:pointer;padding:.55rem .8rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+details.w>summary::-webkit-details-marker{display:none}
+details.w>summary::before{content:"\25B8";color:var(--mut);margin-right:.5rem;transition:transform .12s}
+details.w[open]>summary::before{transform:rotate(90deg)}
+details.w>summary .sn{flex:1}
+.pl{color:var(--mut);text-decoration:none;opacity:0}details.w>summary:hover .pl,.pl:focus{opacity:1}
+.wb{padding:.1rem 1rem .8rem;border-top:1px solid var(--line);background:var(--bg);border-radius:0 0 8px 8px}
+.wb ul{padding-left:1.2rem}.wb li{margin:.15rem 0}
+.tw{overflow-x:auto;margin:.8rem 0}
+table{border-collapse:collapse;font-size:.88rem;width:100%}
+th,td{border:1px solid var(--line);padding:.3rem .55rem;text-align:left;vertical-align:top;white-space:nowrap}
+th{background:var(--card)}
+.bi{font-style:italic;font-size:.875rem;border-left:4px solid var(--acc);background:var(--card);padding:.5rem 1rem;margin:.8rem 0;border-radius:0 6px 6px 0}
+.bi p{margin:.4rem 0}
+p.note{color:var(--mut);margin:.8rem 0}
+details.fam{background:transparent}
+details.fam>.wb{padding-top:.4rem}
+details.top>summary{font-size:1.25rem}
+details.fam details.w{background:var(--card)}
+.hidden{display:none!important}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+@media(max-width:860px){nav#toc{display:none}}
+
+.mod{display:inline-block;font-size:.68em;font-weight:700;letter-spacing:.04em;padding:0 .42em;margin-right:.4em;border-radius:4px;vertical-align:.1em;color:#fff;line-height:1.55;cursor:help;white-space:nowrap}
+.m-mm{background:#6e7781}.m-gg{background:#8250df}.m-aa{background:#0969da}
+.modlegend p{margin:.35rem 0}.modlegend .mod{margin-right:.5rem}
+.crumb{margin:1rem 0 0;font-size:.9rem}.crumb a{text-decoration:none}
+
+.page{max-width:980px;margin:0 auto;padding:0 1rem 4rem}
+.hero{padding:2.2rem 0 .4rem}
+.hero h1{font-size:2.3rem;line-height:1.15;margin:0 0 .4rem}
+.hero .ver{color:var(--mut);margin:0 0 1rem}
+.hero .lead{font-size:1.15rem;max-width:46rem;margin:0}
+.jump{display:flex;gap:1.1rem;flex-wrap:wrap;margin:1.1rem 0 0;font-size:.95rem}
+h2{margin-top:2.6rem}
+.packs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.1rem;margin:1.1rem 0 0}
+@media(max-width:760px){.packs{grid-template-columns:1fr}}
+.pack{border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:10px;background:var(--card);padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column}
+.pack.full{border-top-color:var(--g)}
+.pack h3{margin:.1rem 0 .15rem;font-size:1.45rem}
+.pack .tag{color:var(--mut);margin:0 0 .8rem;font-weight:600}
+.pack p{margin:.5rem 0}
+.pack h4{margin:1rem 0 .3rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mut)}
+.pack ul{margin:.2rem 0;padding-left:1.2rem}.pack li{margin:.2rem 0}
+.pack .go{margin-top:auto;padding-top:1rem;font-weight:600}
+.pack .go a{display:inline-block;padding:.45rem .8rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);text-decoration:none}
+.pack .go a:hover{border-color:var(--acc)}
+.note2{color:var(--mut);margin:1rem 0 0}
+table.glance{width:100%;margin:.9rem 0 0}
+table.glance th,table.glance td{white-space:normal;vertical-align:middle}
+table.glance td.y,table.glance td.n{text-align:center;width:6.5rem}
+table.glance td.n{color:var(--mut)}
+table.glance th.c{text-align:center}
+table.glance td.g{color:var(--mut);font-size:.85rem}
+.mn{font-weight:600;white-space:nowrap}
+.grp{margin:1.8rem 0 .2rem}
+.grp h3{margin:0 0 .1rem;font-size:1.2rem}
+.grp p{margin:0;color:var(--mut)}
+.mc{border:1px solid var(--line);border-radius:10px;background:var(--card);padding:1rem 1.2rem 1.1rem;margin:.8rem 0}
+.mc h4{margin:0 0 .2rem;font-size:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.chips{display:flex;gap:.4rem;flex-wrap:wrap;margin:.1rem 0 .6rem}
+.chip{font-size:.75rem;font-weight:600;padding:.1rem .5rem;border-radius:999px;border:1px solid var(--line);color:var(--mut);background:var(--bg)}
+.chip.v{border-color:var(--acc);color:var(--acc)}.chip.i{border-color:var(--g);color:var(--g)}
+.mc p{margin:.45rem 0}
+.mc ul{margin:.3rem 0;padding-left:1.2rem}.mc li{margin:.2rem 0}
+.mc .pn{margin-top:.7rem;padding-top:.6rem;border-top:1px solid var(--line);color:var(--mut);font-size:.9rem}
+</style>
+</head>
+<body>
+<div class="page">
+<header class="hero">
+<h1>Helldivers Hotfixer Modpack</h1>
+<p class="ver">0.9.0 (beta) · Telair</p>
+<p class="lead">Helldivers Hotfixer is a set of six HellForge mods for Helldivers 2. Choose the Complete Experience to raise the weaker weapons and gear to the level of the strongest and make the highest difficulties harder to match. Choose Vanilla+ to leave the game's balance alone and improve weapon handling and quality of life.</p>
+<nav class="jump"><a href="#choose">Choose your experience</a><a href="#mods">What each mod does</a><a href="#authors-notes">Author's notes</a><a href="#patch-notes">Patch notes</a></nav>
+</header>
+<h2 id="choose">Choose your experience</h2>
+<div class="packs"><section class="pack full"><h3>Complete Experience</h3><p class="tag">All of Vanilla+, plus the balance changes the pack was built around.</p><p>The Complete Experience is the whole modpack: all six mods. Meta Mender and Weakpoint Wrangler change how the game plays. The aim is a 'French-Vanilla' experience; not exactly classic Helldivers, but meant to feel and operate similarly while bringing much of the weaker arsenal up to the power level of the more meta-defining options.</p><p>Meta Mender also makes the top difficulties harder, to offset the power creep in the game's equipment.</p><h4>Mods</h4><ul><li><a href='#arsenal-augmenter'>Arsenal Augmenter</a></li><li><a href='#gunplay-governor'>Gunplay Governor</a></li><li><a href='#stratagem-sorter'>Stratagem Sorter</a></li><li><a href='#particle-pruner'>Particle Pruner</a></li><li><a href='#meta-mender'>Meta Mender</a></li><li><a href='#weakpoint-wrangler'>Weakpoint Wrangler</a></li></ul><h4>Choose the Complete Experience for:</h4><ul><li>Arsenal rebalanced, weaker weapons and gear improved.</li><li>Lock-on and arc weapons aim for weak points.</li><li>Highest mission difficulties have more frequent patrols and larger encounters.</li><li>Weapon aim is steadier, handling is snappier.</li><li>Secondary weapon progression, more attachment options.</li><li>Clearer stratagem menu with more subcategories.</li><li>Minor particle effect cleanup to reduce aim clutter.</li><li>Intended game balance for the Helldivers Hotfixer modpack.</li></ul><p class="go"><a href="complete.html">Read the Complete patch notes</a></p></section><section class="pack "><h3>Vanilla+ Experience</h3><p class="tag">The game you know, with better handling and a few quality-of-life fixes.</p><p>Vanilla+ leaves the numbers that decide fights alone: damage, fire rate, ammo, stratagems, enemies and difficulty stay as in the base game. It changes how weapons handle and what you can attach to them, and tidies the stratagem menu and weapon effects.</p><h4>Mods</h4><ul><li><a href='#arsenal-augmenter'>Arsenal Augmenter</a></li><li><a href='#gunplay-governor'>Gunplay Governor</a></li><li><a href='#stratagem-sorter'>Stratagem Sorter</a></li><li><a href='#particle-pruner'>Particle Pruner</a></li></ul><h4>Choose the Vanilla+ Experience for:</h4><ul><li>Minimal changes to the Helldivers 2 game balance.</li><li>Weapon aim is steadier, handling is snappier.</li><li>Secondary weapon progression, more attachment options.</li><li>Clearer stratagem menu with more subcategories.</li><li>Minor particle effect cleanup to reduce aim clutter.</li></ul><p class="go"><a href="vanilla-plus.html">Read the Vanilla+ patch notes</a></p></section></div>
+<div class="tw"><table class="glance"><tr><th>Group</th><th>Mod</th><th class="c">Complete</th><th class="c">Vanilla+</th></tr><tr><td class="g">Core</td><td class="mn"><a href="#arsenal-augmenter">Arsenal Augmenter</a></td><td class="y">✓</td><td class="y">✓</td></tr><tr><td class="g">Core</td><td class="mn"><a href="#gunplay-governor">Gunplay Governor</a></td><td class="y">✓</td><td class="y">✓</td></tr><tr><td class="g">Quality of life</td><td class="mn"><a href="#stratagem-sorter">Stratagem Sorter</a></td><td class="y">✓</td><td class="y">✓</td></tr><tr><td class="g">Quality of life</td><td class="mn"><a href="#particle-pruner">Particle Pruner</a></td><td class="y">✓</td><td class="y">✓</td></tr><tr><td class="g">Reworked game balance</td><td class="mn"><a href="#meta-mender">Meta Mender</a></td><td class="y">✓</td><td class="n">–</td></tr><tr><td class="g">Reworked game balance</td><td class="mn"><a href="#weakpoint-wrangler">Weakpoint Wrangler</a></td><td class="y">✓</td><td class="n">–</td></tr></table></div>
+<p class="note2">Not sure? The Complete Experience is Vanilla+ plus Meta Mender and Weakpoint Wrangler, so you can start with Vanilla+ and add those two later. Playing co-op? HellForge compares gameplay mods between the players in a lobby and refuses the join if they differ, so agree on one experience first.</p>
+<h2 id="mods">What each mod does</h2>
+<p>All six are gameplay mods. Arsenal Augmenter and Gunplay Governor are the core of both experiences. Required together.</p>
+<div class="grp"><h3>Core</h3><p>Required together. Both experiences include them.</p></div><div class="mc" id="arsenal-augmenter"><h4>Arsenal Augmenter</h4><div class="chips"><span class="chip">Core</span><span class="chip i">Complete</span><span class="chip v">Vanilla+</span></div><p>Gives you more options to customize your weapons, without leaving the design space of original Helldivers 2. Secondary options get access to customization and level progression through the same menu you're used to. Primary and secondary weapons gain access to more of the game's own attachments, including 3 'new' underbarrel attachments from the game files.</p><ul><li>Secondary weapons get their own level progression, gain experience at the end of missions, have camo support, and some appropriate attachment options to improve usability.</li><li>Out-of-universe primary weapons gain their own level progression, mission experience, camo support, and occasionally some theme-appropriate attachment options.</li><li>Weapon Patterns reorganized and 3 patterns added to the game.</li><li>Sights and attachments are repositioned on several weapons to improve weapon look and feel.</li><li>Some weapons received adjustments to rails and animations to support more attachment options.</li><li>Numerous small graphics adjustments to make weapons bug-free and act as you'd expect.</li></ul><p class="pn">In the patch notes: only this mod's attachment stat changes (muzzle devices, underbarrel attachments, optics and magazine ergonomics), tagged with the <span class="mod m-aa" title="Arsenal Augmenter">AA</span> badge. The rest is menus, unlocks and positions rather than numbers, so this summary is where it is described. After you first enable it, close and restart the game once so the new weapon slots are picked up.</p></div><div class="mc" id="gunplay-governor"><h4>Gunplay Governor</h4><div class="chips"><span class="chip">Core</span><span class="chip i">Complete</span><span class="chip v">Vanilla+</span></div><p>Changes all weapon gunplay. Weapon handling is snappier, aim holds steadier, and recoil feels more relevant and predictable.</p><ul><li>Weapon ergonomics generally increased and normalized.</li><li>Weapon sway significantly reduced, especially for the most standard-issue weapons.</li><li>Recoil and spread adjustments modified with the goal of recoil feeling more normalized across the board.</li><li>Third-person crosshairs added for weapons that were missing them.</li><li>Includes support for weapons added by other mods, such as the AR-23L Liberator Legacy and Scope of Authority Backports, so that they feel like the rest of the arsenal when you have them installed.<ul><li>(See compatibility lists for details; this is an ongoing work in progress.)</li></ul></li><li>Changes were designed around the Complete Experience.<ul><li>As such, some underperforming vanilla weapons may feel slightly worse (due to recoil) as a result, while only using the Vanilla+ modpack.</li></ul></li></ul><p class="pn">In the patch notes: its changes carry the <span class="mod m-gg" title="Gunplay Governor">GG</span> badge, in both the Vanilla+ and Complete notes.</p></div><div class="grp"><h3>Highly recommended quality of life</h3><p>Optional, but they make the pack nicer to play. Both experiences include them.</p></div><div class="mc" id="stratagem-sorter"><h4>Stratagem Sorter</h4><div class="chips"><span class="chip">Quality of life</span><span class="chip i">Complete</span><span class="chip v">Vanilla+</span></div><p>Regroups and recolors the stratagem menu so related stratagems sit together and each group has its own color.</p><ul><li>Groups such as Orbital, Air, Sentries, Emplacements, Companions, Backpacks, Expendables, Melee, the vehicles and exosuits, and the Energy, Ballistic, Explosive and Chemical weapons.</li><li>Stratagems added by other mods are filed into those groups automatically; anything that does not fit goes into a Modded Stratagems group.</li><li>The same colors appear where you buy stratagems on the ship.</li></ul><p class="pn">Not in the patch notes: it changes where stratagems appear in the menu, not what they do.</p></div><div class="mc" id="particle-pruner"><h4>Particle Pruner</h4><div class="chips"><span class="chip">Quality of life</span><span class="chip i">Complete</span><span class="chip v">Vanilla+</span></div><p>Cleans up distracting muzzle effects on some weapons, so there is less visual noise when you fire.</p><ul><li>Removes/reduces some muzzle smoke effects that fully obscure the target while firing.</li><li>Tones down muzzle flash on various weapons, especially energy weapons.</li><li>Small 4x and 10x scope adjustments to fix long-term Helldivers scope alignment bug.</li><li>Future plans to reduce brightness and severity of strobing/flashing lights on enemies.</li><li>Intended as a fairly low-impact effect reducer, only removing the most egregious offenders.</li><li>Notes:<ul><li>Purely optional mod; if you have a preferred effect-reducing mod, use that instead!</li><li>Conflicts with other particle/effect modifying mods are likely when they affect the same weapons.</li><li>Conflicts with mods that add weapons, especially those based on existing weapons, are possible.</li></ul></li></ul><p class="pn">Not in the patch notes: it changes how weapons look, not how they perform.</p></div><div class="grp"><h3>Reworked game balance</h3><p>Required together. Both of these change how the game plays; they are the difference between the Complete Experience and Vanilla+. The Complete modpack aims for a 'French-Vanilla' feel; similar to Vanilla Helldivers, but the highest difficulties are more enemy-rich, weaker weapons are better tuned to be worth their arsenal slot, and weakpoint-based (guided &amp; arc) weapons are more powerful and consistent. <br>The goals were to add more viable weapon options and raise the power-level floor, without significantly adjusting the ceiling. The math, playtesting, and 'feel' of the power balance is much tighter now than the live servers have ever been, in my opinion. However, the community will have to be the ones to give me that feedback or not, ultimately.</p></div><div class="mc" id="meta-mender"><h4>Meta Mender</h4><div class="chips"><span class="chip">Reworked game balance</span><span class="chip i">Complete</span></div><p>The core of the rebalance modpack. For full details, refer to the <a href="complete.html">Changelog/Patch Notes</a>.</p><ul><li>The hardest difficulties get more enemies. Difficulties 7–10 have bigger encounter and guard budgets and more frequent, more simultaneous patrols, to offset the power creep in equipment. Original Difficulty 10 settings now sit between 8 &amp; 9, and 10 becomes a bridge to the HellForge Difficulty 11 missions.</li><li>Light enemy tuning. Charger leg flesh is more fragile, Impaler tentacles can be killed, and Alpha Commanders &amp; Warriors bleed out slightly faster. Wretches can be killed via headshots, but bleed out slowly when downed. Enemy death explosion blast radii are smaller and less annoying.</li><li>Narrows the gap between the best and worst gear. Underperformers are raised toward the meta picks instead of the meta being pulled down, so more weapons, grenades and stratagems are worth taking.</li><li>Ballistic primaries get the biggest weapon rework. They had fallen behind the explosive primaries and fire/chemical weapons. Most now hit harder, penetrate more armor and stagger more, depending on their role. The Liberator family fires faster, and the heavier rifles fire slower to balance their bigger hits.</li><li>Ballistic secondaries are more able to compete with their explosive counterparts through damage, accuracy, and ammo increases. Re-Educator reworked to better fill a crowd control niche.</li><li>Support weapons are retuned across all five groups. Plasma weapons get more demolition force, and the flamethrowers' fire application and damage per minute are matched to the Cremator. The Railgun returns to (nearly) its former glory, with a fully charged shot able to over-penetrate and kill Charger legs in a single shot. Anti-Materiel Rifle is better at dealing with material. Laser Cannon has a more defined role for clearing chaff and elite enemies.</li><li>Grenades reworked across the board to meet the power level of the best performers, being pushed more to the role of a more powerful and limited resource. Grenades are slightly more plentiful on average (to offset Supply Bag changes), Stun Grenades work against more large enemies, and Frag/Explosive grenades are worth using.</li><li>Stratagems are retuned. Many Orbital cooldowns are shortened, Eagles re-arm faster, Expendables have more uptime. Sentries, Orbitals, Companions, Backpacks, and Shields have all received some tuning to give them more distinct roles.</li><li>Limited and targeted nerfs to a handful of balance-warping equipment, with the Supply Bag being most notable (now holding 2 supplies instead of 4).</li><li>Ammo and reloads generally improved. Many weapons carry more spare magazines and reload slightly faster. Ammo for the Ultimatum, Breacher, Missile Pistol, Grenade Pistol and stims is slightly more plentiful to adapt to Supply Bag changes.</li><li>A handful of armor passives and boosters are also adjusted: Reduced Signature, Scout, Surplus EAT Allocation, and the Sample Scanner and Sample Extricator.</li><li>More gear can handle objectives. The Plasma primary and secondary weapons, Bolt Pistol, JAR-5 Dominator, and the Re-Educator can now destroy bug holes, bot fabricators and warp ships.</li></ul><p class="pn">Required together with Weakpoint Wrangler. In the patch notes: its changes carry the <span class="mod m-mm" title="Meta Mender">MM</span> badge, in the Complete notes.</p></div><div class="mc" id="weakpoint-wrangler"><h4>Weakpoint Wrangler</h4><div class="chips"><span class="chip">Reworked game balance</span><span class="chip i">Complete</span></div><p>Moves the lock-on point of many enemies and structures to a weak point, such as a head, a joint or a fabricator frame, so that lock-on weapons aim there.</p><ul><li>Lock-on points for most enemy models are adjusted across all factions.</li><li>Lock-on weapons (W.A.S.P., Spear, Warrant, etc.) are significantly more powerful and consistent.</li><li>Arc weapons of all kinds use the same lock-on point, and are significantly more powerful and consistent (while still being quite dangerous).</li><li>Sentries aim through the same lock-on point, changing their behavior somewhat. At close range they are often more effective, at long range it varies by enemy type. Other sentry-behavior mods are generally compatible.</li><li>Meta Mender's balance is tuned with these lock-on points in mind. Required together.</li></ul><p class="pn">Not in the patch notes: its changes are lock-on positions, not numbers. Built on <em>Weakpoint Lock-On All-In-One 3.0</em> by potatoman7676 and 치킨맛참새, used with their permission; their <a href="https://ayakamods.com/mods/weakpoint-lock-on-v2.3981/">original</a> is the live-game version.</p></div>
+<h2 id="authors-notes">Author's notes</h2>
+<p>The HellForge Editor supersedes any changes made by these mods. However, that also means that you have to scrub your Editor changes if you want my changes to apply. (Save your preset before clearing it!)</p>
+<p>That's intentional; if you don't like a change I made, you can change it back. It's our game, we can play it how we want to.</p>
+<p>Balance changes are the culmination of 400+ hours of gameplay testing in the last 3 months (as of release).</p>
+<p>This system is not perfect; I am fallible and am open to community feedback. However,</p>
+<p>I expect community feedback to be thoughtful, use specific enemy break points and equipment comparisons to justify the recommendations, and be open to discussion.</p>
+<h2 id="patch-notes">Patch notes</h2>
+<p>The patch notes list every number that changed, old → new, grouped by weapon. A badge on each line shows which mod makes it: <span class="mod m-mm" title="Meta Mender">MM</span> Meta Mender, <span class="mod m-gg" title="Gunplay Governor">GG</span> Gunplay Governor, <span class="mod m-aa" title="Arsenal Augmenter">AA</span> Arsenal Augmenter. Mods whose changes are not numbers (Weakpoint Wrangler, Stratagem Sorter, Particle Pruner) are described above instead.</p>
+<ul>
+<li><a href="complete.html">Complete patch notes</a>: every change in the Complete Experience, from all six mods.</li>
+<li><a href="vanilla-plus.html">Vanilla+ patch notes</a>: the handling and attachment changes only, from Gunplay Governor and Arsenal Augmenter.</li>
+</ul>
+<footer>Helldivers Hotfixer Modpack 0.9.0 (beta).</footer>
+</div>
+</body>
+</html>

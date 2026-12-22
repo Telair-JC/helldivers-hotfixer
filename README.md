@@ -2,7 +2,7 @@
 
 A set of HellForge mods for Helldivers 2 that are built to work together. There are two ways to play them: take the full set and bring the weaker arsenal up to the level of the meta-defining options, or keep the game's balance and improve how it handles.
 
-**Version 0.9.0 (beta).** Site and patch notes: https://telair-jc.github.io/helldivers-hotfixer/
+**Version 0.9.1 (beta).** Site and patch notes: https://telair-jc.github.io/helldivers-hotfixer/
 
 ## Choose your experience
 

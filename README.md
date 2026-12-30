@@ -42,13 +42,14 @@ The Complete Experience is Vanilla+ plus Meta Mender and Weakpoint Wrangler, so 
 | Reworked game balance | [Meta Mender](https://github.com/Telair-JC/meta-mender) | ✓ | – |
 | Reworked game balance | [Weakpoint Wrangler](https://github.com/Telair-JC/weakpoint-wrangler) | ✓ | – |
 
-Arsenal Augmenter and Gunplay Governor are required together. Meta Mender and Weakpoint Wrangler are required together. Each mod has its own repo with its own README, changelog and releases; download each mod's zip from its Releases page.
+Arsenal Augmenter and Gunplay Governor are required together. Meta Mender and Weakpoint Wrangler are required together. Each mod has its own repo with its own README, changelog and releases; download each mod's zip from its Releases page, or [all six in one zip](https://github.com/Telair-JC/helldivers-hotfixer/releases/latest).
 
 ## Install
 
 1. Install [HellForge](https://github.com/SkyeShade/HellForge) for Helldivers 2.
-2. From each mod's Releases page, download the zips for your experience and put them in `<HellForge>\mods` (keep them as zips).
-3. Switch the mods on on the Mods page and play. After first enabling Arsenal Augmenter, close and restart the game once so the new weapon slots are picked up.
+2. Download the pack zip from [this repo's Releases page](https://github.com/Telair-JC/helldivers-hotfixer/releases/latest) and unpack it, but not in HellForge's `mods` folder. It holds the six mod zips.
+3. Put the mod zips for your experience straight into `<HellForge>\mods` (keep them as zips), and take out older versions.
+4. Switch the mods on on the Mods page and play. After first enabling Arsenal Augmenter, close and restart the game once so the new weapon slots are picked up.
 
 ## Playing co-op
 

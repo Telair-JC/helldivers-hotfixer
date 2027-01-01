@@ -2,7 +2,7 @@
 
 A set of HellForge mods for Helldivers 2 that are built to work together. There are two ways to play them: take the full set and bring the weaker arsenal up to the level of the meta-defining options, or keep the game's balance and improve how it handles.
 
-**Version 0.9.8 (beta).** Site and patch notes: https://telair-jc.github.io/helldivers-hotfixer/
+**Version 0.9.8 (beta), with Meta Mender 0.9.8.1.** Site and patch notes: https://telair-jc.github.io/helldivers-hotfixer/
 
 ## Choose your experience
 
@@ -46,7 +46,7 @@ Arsenal Augmenter and Gunplay Governor are required together. Meta Mender and We
 
 ## Install
 
-1. Install [HellForge](https://github.com/SkyeShade/HellForge) for Helldivers 2. Keep HELLDIVERS 2 itself installed in Steam and up to date: Particle Pruner takes a few effects from it.
+1. Install [HellForge](https://github.com/SkyeShade/HellForge) for Helldivers 2 (a nightly with mod SDK 23 or newer). Keep HELLDIVERS 2 itself installed in Steam and up to date: Particle Pruner takes a few effects from it.
 2. Download the pack zip from [this repo's Releases page](https://github.com/Telair-JC/helldivers-hotfixer/releases/latest) and unpack it, but not in HellForge's `mods` folder. It holds the six mod zips.
 3. Put the mod zips for your experience straight into `<HellForge>\mods` (keep them as zips), and take out older versions.
 4. Switch the mods on on the Mods page and play. After first enabling Arsenal Augmenter, close and restart the game once so the new weapon slots are picked up.
